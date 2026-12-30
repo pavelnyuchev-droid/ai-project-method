@@ -1,0 +1,7 @@
+{
+  "name": "ai-project-method",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
